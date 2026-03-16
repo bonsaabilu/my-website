@@ -1,0 +1,163 @@
+:root {
+  --primary: #0a3d62;
+  --light-bg: #f8f9fa;
+  --card-bg: #ffffff;
+  --text: #2d3436;
+  --accent: #e67e22;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Source Sans 3', system-ui, sans-serif;
+  background: var(--light-bg);
+  color: var(--text);
+  line-height: 1.6;
+  padding: 20px 10px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.header {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 3.5rem 1.5rem 2.5rem;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  opacity: 0.9;
+}
+
+#img-div {
+  padding: 2.5rem 1.5rem 1rem;
+  text-align: center;
+  background: var(--light-bg);
+}
+
+#image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 1.2rem;
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease;
+}
+
+#image:hover {
+  transform: scale(1.03);
+}
+
+#img-caption {
+  font-style: italic;
+  color: #555;
+  font-size: 1.05rem;
+}
+
+#tribute-info {
+  padding: 2.5rem 2rem;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--primary);
+  margin: 2rem 0 1.2rem;
+  font-size: 2.1rem;
+}
+
+h3 {
+  color: var(--primary);
+  margin: 1.8rem 0 1rem;
+  font-size: 1.5rem;
+}
+
+ul {
+  list-style: none;
+  padding-left: 1.4rem;
+}
+
+ul li {
+  margin-bottom: 0.9rem;
+  position: relative;
+  padding-left: 1.6rem;
+}
+
+ul li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+blockquote {
+  background: #f1f5f9;
+  border-left: 5px solid var(--primary);
+  margin: 2.5rem 0;
+  padding: 1.5rem 2rem;
+  font-style: italic;
+}
+
+blockquote p {
+  font-size: 1.25rem;
+  margin-bottom: 0.8rem;
+}
+
+blockquote cite {
+  display: block;
+  text-align: right;
+  color: #555;
+  font-size: 1.05rem;
+}
+
+.read-more {
+  font-size: 1.15rem;
+  text-align: center;
+  margin: 2.5rem 0 1rem;
+}
+
+#tribute-link {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid var(--accent);
+  transition: all 0.2s;
+}
+
+#tribute-link:hover {
+  color: var(--accent);
+  border-color: transparent;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #777;
+  font-size: 0.95rem;
+  border-top: 1px solid #eee;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  h1 { font-size: 2.6rem; }
+  .header { padding: 2.5rem 1rem 2rem; }
+  #tribute-info { padding: 2rem 1.2rem; }
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tribute to Prof. Gebisa Ejeta</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* General Reset */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family:'Source Sans 3', sans-serif;
+      background:#0a1b3d; /* dark blue background */
+      color:#f0f0f0;
+      line-height:1.6;
+    }
+    a { color:#f1c40f; text-decoration:none; transition:0.3s; }
+    a:hover { color:#ffd700; }
+
+    /* Navbar */
+    nav {
+      display:flex;
+      justify-content:center;
+      background:#102347; 
+      padding:1rem;
+      position:sticky;
+      top:0;
+      z-index:100;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+    nav a { margin:0 1rem; font-weight:600; font-size:1rem; }
+
+    /* Header */
+    .header {
+      text-align:center;
+      padding:3rem 1rem;
+      background: linear-gradient(135deg, #102347, #1b2a59); 
+      color:#fff;
+      box-shadow: 0 0 20px rgba(15,42,75,0.5);
+    }
+    #title {
+      font-family:'Playfair Display', serif;
+      font-size:3rem;
+      margin-bottom:0.5rem;
+      text-shadow: 0 0 8px #f1c40f, 0 0 20px #1b2a59;
+    }
+    .subtitle { font-size:1.3rem; color:#d3dfff; }
+
+    /* Main Section */
+    main { max-width:1100px; margin:2rem auto; padding:0 1rem; }
+
+    /* Image Section */
+    #img-div { text-align:center; margin:2rem auto; }
+    #image {
+      max-width:100%; height:auto;
+      border-radius:20px;
+      box-shadow: 0 10px 30px rgba(27,42,89,0.4);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+    #image:hover { transform: scale(1.05); box-shadow: 0 20px 40px rgba(27,42,89,0.6); }
+    #img-caption { font-size:1rem; color:#ccc; margin-top:0.5rem; font-style:italic; }
+
+    /* Tribute Info */
+    #tribute-info { margin-top:2rem; }
+    #tribute-info h2 {
+      font-family:'Playfair Display', serif;
+      font-size:2.2rem;
+      color:#f1c40f;
+      text-align:center;
+      margin-bottom:1rem;
+      text-shadow: 0 0 5px #f1c40f;
+    }
+    #tribute-info p { margin-bottom:1rem; font-size:1.1rem; color:#f0f0f0; }
+
+    /* Research Cards */
+    .cards-container {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:2rem;
+      margin-top:2rem;
+    }
+    .card {
+      background:#102347; 
+      border-radius:20px;
+      padding:1.8rem;
+      flex:1 1 250px;
+      max-width:320px;
+      box-shadow: 0 0 15px rgba(15,42,75,0.5);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor:pointer;
+    }
+    .card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 0 25px #f1c40f, 0 0 35px #1b2a59;
+    }
+    .card h3 { font-family:'Playfair Display', serif; margin-bottom:0.5rem; color:#f1c40f; }
+    .card p { font-size:1rem; line-height:1.5; color:#f0f0f0; }
+
+    /* Blockquote */
+    blockquote {
+      border-left:4px solid #f1c40f;
+      padding-left:1rem; 
+      margin:2rem 0;
+      font-style:italic;
+      background: rgba(16,35,71,0.6);
+      border-radius:12px;
+      padding:1rem 1.5rem;
+      box-shadow: 0 0 10px #1b2a59;
+      color:#f0f0f0;
+    }
+    blockquote cite { display:block; margin-top:0.5rem; color:#f1c40f; }
+
+    /* Footer */
+    footer {
+      text-align:center;
+      padding:2rem;
+      background:#102347;
+      color:#fff;
+      font-weight:600;
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.3);
+    }
+
+    /* Wikipedia Link */
+    .wiki-link {
+      display:block;
+      text-align:center;
+      margin-top:2rem;
+      font-weight:600;
+      font-size:1.1rem;
+      color:#f1c40f;
+      text-shadow: 0 0 5px #1b2a59;
+    }
+    .wiki-link:hover { color:#ffd700; }
+
+    /* Responsive */
+    @media(max-width:768px){
+      #title { font-size:2rem; }
+      nav { flex-direction:column; }
+      nav a { margin:0.5rem 0; }
+      .cards-container { flex-direction:column; align-items:center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#tribute-info">Life & Research</a>
+    <a href="#quote">Quote</a>
+    <a href="#footer">Contact</a>
+  </nav>
+
+  <!-- Header -->
+  <header class="header" id="home">
+    <h1 id="title">Prof. Gebisa Ejeta</h1>
+    <p class="subtitle">Nobel Laureate in Agriculture • 1950 – Present</p>
+  </header>
+
+  <!-- Main -->
+  <main>
+
+    <!-- Image -->
+    <figure id="img-div">
+      <img id="image" src="download.jpg" alt="Prof. Gebisa Ejeta smiling during a lecture">
+      <figcaption id="img-caption">
+        Prof. Ejeta inspiring young scientists and farmers through his innovative research
+      </figcaption>
+    </figure>
+
+    <!-- Tribute Info -->
+    <section id="tribute-info">
+      <h2>Life & Legacy</h2>
+      <p>
+        Gebisa Ejeta is an Ethiopian-American plant breeder and geneticist recognized for his pioneering work in developing drought-tolerant sorghum varieties.
+        Born in 1950 in Ethiopia, he pursued studies in agronomy and plant genetics, eventually becoming a leading researcher in agricultural science.
+      </p>
+      <p>
+        His contributions have significantly increased crop yields, enhanced food security, and empowered millions of farmers across Africa.
+        Prof. Ejeta’s work earned him the 2009 World Food Prize and a nomination for the Nobel Peace Prize.
+      </p>
+
+      <h2>Key Research Contributions</h2>
+      <div class="cards-container">
+        <div class="card">
+          <h3>Sorghum Breeding</h3>
+          <p>Developed high-yield, drought-resistant sorghum varieties to ensure food security in Africa.</p>
+        </div>
+        <div class="card">
+          <h3>Agricultural Genetics</h3>
+          <p>Pioneered plant genetics techniques for crop resilience, disease resistance, and sustainability.</p>
+        </div>
+        <div class="card">
+          <h3>Farmer Training</h3>
+          <p>Mentored thousands of farmers, spreading modern agronomy techniques across communities.</p>
+        </div>
+        <div class="card">
+          <h3>Global Impact</h3>
+          <p>Recipient of the World Food Prize and Nobel Peace Prize nominee, advocating for food security worldwide.</p>
+        </div>
+      </div>
+
+      <!-- Wikipedia Link -->
+      <a class="wiki-link" href="https://en.wikipedia.org/wiki/Gebisa_Ejeta" target="_blank" rel="noopener noreferrer">
+        Learn more on Wikipedia
+      </a>
+    </section>
+
+    <!-- Quote Section -->
+    <section id="quote">
+      <blockquote>
+        <p>“Science is the key to solving problems that affect the most vulnerable.”</p>
+        <cite>— Prof. Gebisa Ejeta</cite>
+      </blockquote>
+    </section>
+
+    <!-- Suggested Scientists -->
+    <section id="suggestions" style="margin-top:3rem; text-align:center;">
+      <h2 style="color:#f1c40f;">Other Notable Ethiopian Scientists</h2>
+      <p>Some inspiring figures include: <strong>Dr. Elfatih Eltahir</strong>, <strong>Dr. Tewolde Berhan Gebre Egziabher</strong>, <strong>Dr. Yilma Makonnen</strong>, and <strong>Dr. Alemayehu Etea</strong>.</p>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <p>Made with respect & admiration • 2026</p>
+  </footer>
+
+</body>
+</html>

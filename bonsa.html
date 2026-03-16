@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bonsa Abilu | Personal Website</title>
+
+<style>
+
+/* GENERAL */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:#020617;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:22px;
+color:#38bdf8;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+text-shadow:0 0 10px #38bdf8;
+}
+
+/* MENU ICON */
+
+.menu{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h2{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.hero p{
+color:#94a3b8;
+margin-bottom:20px;
+}
+
+.hero img{
+width:160px;
+border-radius:50%;
+border:4px solid #38bdf8;
+box-shadow:0 0 20px #38bdf8;
+margin-top:20px;
+transition:0.4s;
+}
+
+.hero img:hover{
+transform:scale(1.1);
+box-shadow:0 0 40px #38bdf8;
+}
+
+/* SECTIONS */
+
+section{
+max-width:900px;
+margin:auto;
+padding:70px 20px;
+}
+
+section h2{
+color:#38bdf8;
+margin-bottom:20px;
+text-align:center;
+}
+
+section p{
+text-align:center;
+color:#cbd5f5;
+margin-bottom:15px;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:#020617;
+padding:25px;
+border-radius:10px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #38bdf8;
+}
+
+.card h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+/* GOALS */
+
+.goals-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.goal-card{
+background:#020617;
+padding:25px;
+border-radius:12px;
+width:250px;
+text-align:center;
+transition:0.4s;
+}
+
+.goal-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #38bdf8;
+}
+
+.goal-card h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.social-icons{
+margin-top:20px;
+}
+
+.social-icons a{
+display:inline-block;
+margin:10px;
+padding:12px 18px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+background:#020617;
+border:1px solid #38bdf8;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+background:#38bdf8;
+color:#020617;
+box-shadow:0 0 15px #38bdf8;
+transform:scale(1.1);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#020617;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+nav ul{
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+background:#020617;
+flex-direction:column;
+align-items:center;
+display:none;
+}
+
+nav ul.show{
+display:flex;
+}
+
+nav ul li{
+margin:15px 0;
+}
+
+.menu{
+display:block;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Bonsa.dev</div>
+
+<ul id="navLinks">
+
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#goals">Goals</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="menu" onclick="toggleMenu()">☰</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h2>Welcome To My Website</h2>
+
+<h1>Bonsa Abilu</h1>
+
+<p>Aspiring Software Engineer | ASTU Student | Tech Enthusiast</p>
+
+<img src="bonsa.jpg" alt="Bonsa">
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+My name is Bonsa Abilu, a first-year student at Adama Science and Technology University in Ethiopia.
+I am passionate about technology, programming, and solving problems through software.
+</p>
+
+<p>
+My goal is to become a professional software engineer and build impactful software solutions.
+</p>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2>Education</h2>
+
+<p>
+Currently studying at Adama Science and Technology University (ASTU).
+University life has given me opportunities to explore programming,
+software development, and modern technology.
+</p>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+
+<h3>Personal Website</h3>
+
+<p>
+A biography and portfolio website built using HTML and CSS.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Python Coding Practice</h3>
+
+<p>
+Practicing algorithms and coding problems to improve problem-solving skills.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Future Web Apps</h3>
+
+<p>
+Planning to build full-stack web applications as I learn more technologies.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GOALS -->
+
+<section id="goals">
+
+<h2>Future Goals</h2>
+
+<div class="goals-container">
+
+<div class="goal-card">
+
+<h3>Software Engineer</h3>
+
+<p>
+Become a professional software engineer and build impactful software.
+</p>
+
+</div>
+
+
+<div class="goal-card">
+
+<h3>Continuous Learning</h3>
+
+<p>
+Keep learning new programming languages and technologies.
+</p>
+
+</div>
+
+
+<div class="goal-card">
+
+<h3>Innovation</h3>
+
+<p>
+Develop creative technological solutions that help people.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2>Contact Me</h2>
+
+<p>If you'd like to connect with me, collaborate, or see my work, feel free to reach out.</p>
+
+<div class="social-icons">
+
+<a href="https://github.com/bonsaabilu" target="_blank">🐙 GitHub</a>
+
+<a href="https://www.linkedin.com/in/bonsa-abilu/" target="_blank">💼 LinkedIn</a>
+
+<a href="https://www.youtube.com/@susssbrightmindshub" target="_blank">▶️ YouTube</a>
+
+<a href="mailto:bonsaabilu2@gmail.com">📧 Email</a>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Bonsa Abilu | Personal Website</p>
+
+</footer>
+
+
+<script>
+
+function toggleMenu(){
+document.getElementById("navLinks").classList.toggle("show");
+}
+
+</script>
+
+
+</body>
+</html>
